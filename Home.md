@@ -1,5 +1,7 @@
-Hello everyone,
+# Welcome
 
-I just wanted to point out that this code is not maintained, nor was it completed. I once had a dream to fork and update the code but that never happened. 
+This codebase has little to moderate activity, and is happy to accept pull requests
 
-Sorry :( 
+# Usage
+
+See the README file. The usage is rather simple, so there isn't much to talk about
