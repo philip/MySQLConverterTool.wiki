@@ -8,7 +8,7 @@ By default, the CLI tool directs output to STDOUT. It does not actually alter th
 find . -name '*.php' -exec sh -c "php ~/MySQLConverterTool-master/cli.php -f {} | sponge {}" \;
 ```
 
-If anything else such as variable names needs to be replaced, use:
+If anything else such as variable names needs to be replaced, use [`sed`](https://linux.die.net/man/1/sed):
 
 ```
 find . -name '*.php' -exec sed -i 's/find/replace/g' {} \;
